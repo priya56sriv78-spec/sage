@@ -94,7 +94,7 @@ class CombinatorialFreeModule(UniqueRepresentation, Module, IndexedGenerators):
         B['a'] + 3*B['b']
 
     Some uses of
-    :meth:`sage.categories.commutative_additive_semigroups.CommutativeAdditiveSemigroups.ParentMethods.summation`
+    :meth:`sage.categories.commutative_additive_semigroups.sage.categories.additive_magmas.AdditiveMagmas.ParentMethods.summation`
     and :meth:`sum`::
 
         sage: F = CombinatorialFreeModule(QQ, [1,2,3,4])
